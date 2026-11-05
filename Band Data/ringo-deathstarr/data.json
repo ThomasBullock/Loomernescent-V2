@@ -1,0 +1,43 @@
+{
+  "_id": "5985d929b6421b0527b47c84",
+  "slug": "ringo-deathstarr",
+  "name": "Ringo Deathstarr",
+  "description": "Hailing from Austin, Texas, Ringo Deathstarr is a prominent force in the 21st-century shoegaze revival. The trio—consisting of Elliott Frazier, Alex Gehring, and Daniel Coborn—channels the heavy, feedback-laden aesthetics of pioneers like My Bloody Valentine and The Jesus and Mary Chain. Their signature sound balances a punishing, distorted wall of guitars with a bright melodicism, accented by the sweet, interlocking male-female vocal harmonies of Frazier and Gehring.\n\nAfter debuting with an eponymous EP in 2007, the band garnered international attention with their 2011 full-length debut, Colour Trip. They quickly established a relentless touring schedule, securing high-profile support slots with acts like The Smashing Pumpkins. Throughout the 2010s, they steadily evolved across a series of albums including Mauve (2012) and Pure Mood (2015), culminating in their highly acclaimed, self-titled 2020 LP, which integrated broader ambient and pop soundscapes into their classic template.\n\nRingo Deathstarr has played a vital role in sustaining and revitalizing the shoegaze genre for modern audiences. Often revered for injecting a punchier, rock-oriented energy into a traditionally introverted style, the band has built a dedicated international cult following, particularly in Japan and the UK. Their enduring consistency and respect for sonic architecture have cemented them as foundational stalwarts of the modern alternative underground.",
+  "youtubePL": "https://www.youtube.com/embed/videoseries?list=PLTMsUFwFkdocUjiVeOZAATboEVK0_FKq0",
+  "vimeoPL": "https://vimeo.com/album/4684784",
+  "spotifyID": "3sWLSYm3MFYosc4AZhwajg",
+  "spotifyURL": "https://open.spotify.com/artist/3sWLSYm3MFYosc4AZhwajg",
+  "author": "596da83c4a6d5b31cd18446c",
+  "photos": {
+    "squareLg": "c93abb82-0745-4c5d-b01f-7229dcefbca1_Lg.jpeg",
+    "squareSm": "c93abb82-0745-4c5d-b01f-7229dcefbca1_Sm.jpeg",
+    "galleryThumbs": [
+      "af472e90-3c0f-4521-ba31-3cbab48fdfc8_Sm.jpeg",
+      "75032377-b94e-46bc-8bc0-579144728935_Sm.jpeg",
+      "510a31cd-4aa1-4aea-9ea6-cf058de39a18_Sm.jpeg"
+    ],
+    "gallery": [
+      "af472e90-3c0f-4521-ba31-3cbab48fdfc8_Lg.jpeg",
+      "75032377-b94e-46bc-8bc0-579144728935_Lg.jpeg",
+      "510a31cd-4aa1-4aea-9ea6-cf058de39a18_Lg.jpeg"
+    ]
+  },
+  "location": {
+    "address": "Austin, TX, United States",
+    "coordinates": [-97.74306079999997, 30.267153],
+    "type": "Point"
+  },
+  "created": "2017-08-05T14:41:45.551Z",
+  "yearsActive": ["2007-01-01T00:00:00.000Z"],
+  "tags": ["Female Vox", "Male Vox", "Noughties"],
+  "pastPersonnel": ["Dustin Gaudet", "Renan McFarland"],
+  "personnel": ["Alex Gehring", "Elliott Frazier", "Daniel Coborn"],
+  "labels": [
+    "Club AC30",
+    "Sonic Unyon",
+    "Vinyl Junkie Recordings",
+    "SVC Records",
+    "Fan Death Records"
+  ],
+  "__v": 0
+}

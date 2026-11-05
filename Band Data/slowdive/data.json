@@ -1,0 +1,44 @@
+{
+  "_id": "596da47db376ae2ebb24c572",
+  "slug": "slowdive",
+  "name": "Slowdive",
+  "description": "Formed in Reading, England, in 1989, Slowdive is a definitive pioneer of the shoegaze and dream pop genres. Inspired by the atmospheric textures of Cocteau Twins and The Cure, the band crafted a unique sonic identity. Their signature sound relies on layered, reverberated guitars and the ethereal, interlocking vocals of Rachel Goswell and Neil Halstead.\n\nThe band signed with Creation Records and released seminal albums like Just for a Day (1991) and the critically acclaimed Souvlaki (1993). However, facing a hostile UK music press infatuated with Britpop, they disbanded shortly after releasing Pygmalion in 1995. Following a nearly two-decade hiatus, Slowdive triumphantly reformed in 2014. Their subsequent albums, including 2017's self-titled release and 2023's Everything Is Alive, achieved widespread critical and commercial success.\n\nSlowdive's cultural legacy has grown exponentially since their initial run. Once marginalized by contemporary critics, they are now revered as foundational architects of modern alternative music. Their innovative production techniques and sonic architecture continue to heavily influence generations of ambient, post-rock, and indie artists worldwide.",
+  "youtubePL": "https://www.youtube.com/embed/videoseries?list=PLTMsUFwFkdocUjiVeOZAATboEVK0_FKq0",
+  "spotifyID": "72X6FHxaShda0XeQw3vbeF",
+  "spotifyURL": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF",
+  "author": "5966f1b5d2852d0bbeee0247",
+  "photos": {
+    "squareLg": "0a564179-2cd4-4075-9994-93807cbfb635_Lg.jpeg",
+    "squareSm": "0a564179-2cd4-4075-9994-93807cbfb635_Sm.jpeg",
+    "galleryThumbs": [
+      "c86ee0a3-36e2-46a8-b0d9-f5d3f815a794_Sm.jpeg",
+      "b2016bcc-9ec1-4a10-8b32-c83f97dd71b7_Sm.jpeg"
+    ],
+    "gallery": [
+      "c86ee0a3-36e2-46a8-b0d9-f5d3f815a794_Lg.jpeg",
+      "b2016bcc-9ec1-4a10-8b32-c83f97dd71b7_Lg.jpeg"
+    ]
+  },
+  "location": {
+    "type": "Point",
+    "coordinates": [-0.9781302999999753, 51.4542645],
+    "address": "Reading, United Kingdom"
+  },
+  "created": "2017-07-18T06:02:37.925Z",
+  "yearsActive": [
+    "1989-01-01T00:00:00.000Z",
+    "1995-01-01T00:00:00.000Z",
+    "2014-01-01T00:00:00.000Z"
+  ],
+  "tags": ["Female Vox", "Male Vox"],
+  "pastPersonnel": ["Adrian Sell", "Neil Carter", "Ian McCutcheon"],
+  "personnel": [
+    "Rachel Goswell",
+    "Neil Halstead",
+    "Nick Chaplin",
+    "Christian Savill",
+    "Simon Scott"
+  ],
+  "labels": ["Creation", "SBK", "Dead Oceans"],
+  "__v": 0
+}

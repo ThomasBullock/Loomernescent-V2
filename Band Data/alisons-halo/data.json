@@ -1,0 +1,37 @@
+{
+  "_id": "5985d55fb6421b0527b47c83",
+  "slug": "alisons-halo",
+  "name": "Alison's Halo",
+  "description": "Formed in Tempe, Arizona, in 1992, Alison’s Halo became a standout force in the 1990s American shoegaze and dream pop underground. Founded by Catherine and Adam Cooper, the band’s signature sound blended ethereal, airy vocals with layered, spacey, and heavily delayed guitar riffs. Inspired by British alternative pioneers like Cocteau Twins, Lush, and My Bloody Valentine, they rejected the dominant, jangly \"desert rock\" trend of their local scene in favor of a dense, beautifully chaotic wall of atmospheric sound.\nThe group immediately turned heads for their incendiary, ultra-loud live performances, quickly landing opening slots for international touring acts like The Verve, Curve, and Stereophonics. In a legendary scene twist, Curve’s management allegedly kicked them off a bill out of fear that the Arizona band's staggering volume would literally blow out the venue's PA system. Despite their immense live energy, Alison’s Halo recorded the bulk of their material on modest, multi-track cassette portastudios. These raw recordings were later compiled into their definitive, critically praised 1998 album, Eyedazzler, which arrived just as the band dissolved into a prolonged hiatus.\nWhile mainstream success largely eluded them during their initial 1990s run, Alison's Halo achieved a powerful cult legacy. Their place in alternative music history was cemented when they were featured on Cherry Red Records’ seminal 2016 shoegaze box set, Still in a Dream. Driven by a massive internet-era revival and a new generation of listeners discovering their catalog, the band officially reunited to tour alongside contemporary indie acts like Panchiko, while also unearthing unreleased 1990s session material for their Skywide EP to bridge a thirty-year gap for a growing global fanbase.",
+  "youtubePL": "https://www.youtube.com/embed/videoseries?list=PLTMsUFwFkdod1z8poKsjdfO43RN6tYs_K",
+  "vimeoPL": "",
+  "spotifyID": "1xD4rzgPGOwrc7RHZywzKg",
+  "spotifyURL": "https://open.spotify.com/artist/1xD4rzgPGOwrc7RHZywzKg",
+  "author": "596da83c4a6d5b31cd18446c",
+  "photos": {
+    "squareSm": "45f71205-9116-468e-8ce8-dabe15288315_Sm.jpeg",
+    "squareLg": "45f71205-9116-468e-8ce8-dabe15288315_Lg.jpeg",
+    "galleryThumbs": [
+      "643c0aa7-7946-4e9d-b9a6-aa9813631282_Sm.jpeg",
+      "1e785432-6927-40e2-b032-d693e7892154_Sm.jpeg",
+      "fa83114d-52ad-4260-9fec-bf76101b1804_Sm.jpeg"
+    ],
+    "gallery": [
+      "643c0aa7-7946-4e9d-b9a6-aa9813631282_Lg.jpeg",
+      "1e785432-6927-40e2-b032-d693e7892154_Lg.jpeg",
+      "fa83114d-52ad-4260-9fec-bf76101b1804_Lg.jpeg"
+    ]
+  },
+  "location": {
+    "type": "Point",
+    "coordinates": [-111.94000540000002, 33.4255104],
+    "address": "Tempe, AZ, United States"
+  },
+  "created": "2017-08-05T14:25:35.690Z",
+  "yearsActive": ["1992-01-01T00:00:00.000Z"],
+  "tags": ["Ethereal", "Female Vox"],
+  "pastPersonnel": ["Lynn Anderson", "Thomas Lanser", "Scott Macdonald", "David Rogers"],
+  "personnel": ["Catherine Cooper", "Adam Cooper", "Roger Brogan"],
+  "labels": ["Burnt Hair Records"],
+  "__v": 0
+}
